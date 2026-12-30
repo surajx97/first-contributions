@@ -111,6 +111,7 @@ Hello Everyone
 - [GManuraj](https://github.com/GManuraj)
 - [Kritika Kushwaha](https://github.com/Kritika1kushwaha) - Hi, I'm Kritika!
 - [Gyan Pathak](https://github.com/GyanPathak)
+- [Chinmaya Gambhir]-"Be Grateful"
 - [Tanmay Godha](https://github.com/tanmaygodha25)
 - [Rudra Sharma](https://github.com/AdoxicG)
 - [Anshuman Moharana](https://github.com/shumanarya0)
@@ -10723,3 +10724,4 @@ C
 - [Apoorva Choudhary](https://github.com/apoorvachy) -Hi! this is my first open-souce contribution.
 - [Kezia Sara Kuriakose](https://github.com/Kezia1403)
 - [Mehreen Fatima](https://github.com/mehreenfatimah)
+- [Dheepan Karthik](https://github.com/dheepankarthik) Hi. Learning forking in Git, and making my first contribution...
